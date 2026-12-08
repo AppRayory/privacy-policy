@@ -2,7 +2,7 @@
 
 Looking for Everquiver? Read the [Everquiver: Idle Archer RPG Privacy Policy](everquiver.md).
 
-**Updated December 7, 2026**
+**Updated December 8, 2026**
 
 This policy applies to the Android version of Numshape, provided by PLAVNY Games. For privacy questions, contact [plavnygames@gmail.com](mailto:plavnygames@gmail.com).
 
@@ -16,14 +16,18 @@ Numshape uses your Play Games player ID on the device to associate a local save 
 
 - **Firebase Analytics** records how the game is used, including app opens, sessions, and events such as starting or completing the tutorial. It uses an app installation identifier and may process information such as the device model, operating system, app version, and approximate region derived from the IP address. PLAVNY Games uses these reports to understand how people play and improve the game.
 - **Firebase Crashlytics** receives crash reports, including stack traces, app and device information at the time of a crash, and installation identifiers. Reports can include recent Analytics events that help explain what happened before the crash. PLAVNY Games uses these reports to diagnose and fix crashes.
-- **Google AdMob** serves optional ads that players can choose to watch for in-game coins. When the app requests or displays ads, the SDK may process and share the IP address and approximate location derived from it, interactions such as ad views and taps, app and SDK diagnostics, and permitted device or app identifiers. Google uses these data to deliver and measure ads, provide analytics, and detect fraud and abuse.
+- **Google AdMob** can serve banner, interstitial, and rewarded ads. Watching a rewarded ad for in-game coins is optional. When the app requests or displays ads, the SDK may process and share the IP address and approximate location derived from it, interactions such as ad views and taps, app and SDK diagnostics, and permitted device or app identifiers. Google uses these data to deliver and measure ads, provide analytics, and detect fraud and abuse.
 - **Google Play Billing** processes purchases offered by the game. Numshape receives purchase information, such as the product identifier and signed purchase receipt, to verify a purchase and restore eligible purchases. Google handles your payment details.
 
 The SDKs encrypt data in transit. See [Firebase's data disclosures](https://firebase.google.com/docs/android/play-data-disclosure), [AdMob's data disclosures](https://developers.google.com/admob/android/privacy/play-data-disclosure), and [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites).
 
+## Appodeal ad mediation
+
+Numshape uses Appodeal to request, deliver, and measure advertising from connected ad providers. The Appodeal SDK may process the IP address, the Android Advertising ID where available and permitted, device and network information, diagnostics, and ad interactions such as impressions and taps. See [Appodeal's privacy policy](https://www.appodeal.com/privacy-policy) for information about its data practices and privacy choices.
+
 ## Children and ad choices
 
-Numshape configures its AdMob requests for child treatment and limits ad content to rating G. Watching an ad is optional. If the game displays an **Ad privacy** option, you can use it to review the available ad privacy choices. Firebase Analytics and Crashlytics can collect data even if you choose not to watch an ad. Parents or guardians can contact PLAVNY Games at the address above with questions about their child's data.
+Numshape configures its ad requests for child-directed treatment and non-personalized ads. Appodeal's mature-content filter is enabled, and AdMob ad content is limited to rating G. If the game displays an **Ad privacy** option, you can use it to review the available ad privacy choices. Firebase Analytics and Crashlytics can collect data even if you choose not to watch a rewarded ad. Parents or guardians can contact PLAVNY Games at the address above with questions about their child's data.
 
 ## Retention and deletion
 
